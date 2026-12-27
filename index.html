@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konstantin Erlich</title>
+<meta name="description" content="Circuits designed by Konstantin Erlich in the open SKY130 process.">
+<script src="theme.js?v=44af8982"></script>
+<link rel="stylesheet" href="style.css?v=2fdb84db">
+</head>
+<body>
+<header class="top">
+<a href="#">Konstantin Erlich</a>
+</header>
+
+<main id="chip">
+<div class="intro">
+<h1>Hi :) More soon™</h1>
+</div>
+<section id="projects">
+<ul>
+<li><a href="#inverter"><b>Inverter</b></a></li>
+<li><a href="#sram"><b>SRAM cell</b></a></li>
+</ul>
+</section>
+</main>
+
+<main id="detail" hidden>
+<div class="stage">
+<canvas id="view" tabindex="0" aria-label="3D view of the layout. Drag or use the arrow keys to turn it."></canvas>
+<svg id="pins" aria-hidden="true"></svg>
+<p class="note">* Rendered from GDS and PDK data<span class="sem">, not an actual scan</span></p>
+<div class="tools"><label>Cut <input id="cut" type="range" min="0" max="1" step="0.002" value="0"></label><label><input id="showpins" type="checkbox" checked> Pins</label><label><input id="showlayers" type="checkbox" checked> Layers</label><output id="scale"><i></i><span></span></output></div>
+<button id="more" type="button">Details <span aria-hidden="true">↓</span></button>
+</div>
+<div class="facts" id="facts"></div>
+</main>
+
+<script src="data.js?v=7cd6dfda"></script>
+<script src="chip.js?v=eea27e41"></script>
+</body>
+</html>
